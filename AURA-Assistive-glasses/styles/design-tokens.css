@@ -1,0 +1,57 @@
+:root {
+  color-scheme: dark;
+
+  --color-ink: #eff7fb;
+  --color-muted: #a8bac5;
+  --color-brand: #6de1d2;
+  --color-brand-deep: #a1f2e7;
+  --color-brand-soft: #153833;
+  --color-page: #07131d;
+  --color-surface: #10212d;
+  --color-surface-raised: #142936;
+  --color-border: #29404d;
+  --color-focus: #ffd08a;
+  --color-accent-blue: #a3b6ff;
+  --color-accent-violet: #c2b1ff;
+
+  --font-family-base: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-size-small: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lead: 1.125rem;
+  --font-size-title: clamp(2.8rem, 6vw, 5.25rem);
+
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --space-6: 4rem;
+
+  --radius-card: 1.25rem;
+  --radius-pill: 999px;
+  --content-width: 76rem;
+  --focus-outline: 3px solid var(--color-focus);
+}
+
+:root[data-text-size="large"] {
+  font-size: 112.5%;
+}
+
+:root[data-text-size="larger"] {
+  font-size: 125%;
+}
+
+:root[data-contrast="high"] {
+  --color-ink: #ffffff;
+  --color-muted: #ffffff;
+  --color-brand: #6ffff0;
+  --color-brand-deep: #ffffff;
+  --color-brand-soft: #000000;
+  --color-page: #000000;
+  --color-surface: #000000;
+  --color-surface-raised: #000000;
+  --color-border: #ffffff;
+  --color-focus: #fff36a;
+  --color-accent-blue: #d7ddff;
+  --color-accent-violet: #eadfff;
+}
